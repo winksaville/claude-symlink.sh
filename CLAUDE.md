@@ -23,6 +23,14 @@ Test manually by running:
 ./claude-symlink.sh ./.claude
 ```
 
+## Path Encoding
+
+Claude Code encodes project paths by replacing these characters with `-`:
+- `/` (slash)
+- `.` (dot)
+
+Example: `/home/user/my-project.dev` becomes `-home-user-my-project-dev`
+
 ## Code Structure
 
 Single bash script using:

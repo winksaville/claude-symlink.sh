@@ -40,8 +40,10 @@ fi
 abs_target="$(cd "$(dirname "$target")" && pwd)/$(basename "$target")"
 
 # Get current directory and convert to dash-separated name
+# Claude Code encodes paths by replacing / and . with -
 cwd="$(pwd)"
 symlink_name="${cwd//\//-}"
+symlink_name="${symlink_name//./-}"
 
 # Ensure symlink directory exists
 mkdir -p "$symlink_dir"
